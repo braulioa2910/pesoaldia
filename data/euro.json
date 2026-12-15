@@ -1,6 +1,6 @@
 {
  "fuente": "Banco de México, tipo de cambio del euro (serie SF46410)",
- "actualizado": "2026-12-14T19:58:19Z",
+ "actualizado": "2026-12-15T20:00:14Z",
  "datos": [
   {
    "fecha": "2025-11-10",
@@ -1097,6 +1097,10 @@
   {
    "fecha": "2026-12-14",
    "valor": 21.3749
+  },
+  {
+   "fecha": "2026-12-15",
+   "valor": 21.3275
   }
  ]
 }

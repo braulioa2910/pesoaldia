@@ -1,6 +1,6 @@
 {
  "fuente": "Banco de México, serie SF43718 (FIX)",
- "actualizado": "2026-12-21T19:27:05Z",
+ "actualizado": "2026-12-22T19:31:19Z",
  "datos": [
   {
    "fecha": "2025-11-18",
@@ -1097,6 +1097,10 @@
   {
    "fecha": "2026-12-21",
    "valor": 19.9452
+  },
+  {
+   "fecha": "2026-12-22",
+   "valor": 19.964
   }
  ]
 }
